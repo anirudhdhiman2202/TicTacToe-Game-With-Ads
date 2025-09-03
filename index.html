@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google AdSense Script (replace YOUR-ADSENSE-ID) -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-xxxxxxxxxxxxxxxx"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="layout">
+
+    <!-- Left Sidebar Ads -->
+    <aside class="sidebar left-sidebar">
+      <ins class="adsbygoogle"
+          style="display:block; width:160px; height:600px"
+          data-ad-client="ca-pub-xxxxxxxxxxxxxxxx"
+          data-ad-slot="1111111111"></ins>
+      <script>
+        (adsbygoogle = window.adsbygoogle || []).push({});
+      </script>
+    </aside>
+
+    <!-- Main Game Container -->
+    <main class="game-container">
+
+      <h1>Tic Tac Toe</h1>
+
+      <!-- Mode Selection -->
+      <div class="mode-select" id="modeSelect">
+        <h2>Choose Game Mode</h2>
+        <button onclick="setMode('single')">Single Player vs AI</button>
+        <button onclick="setMode('two')">Two Players</button>
+      </div>
+
+      <!-- Game Section (hidden at start) -->
+      <div class="game-section" id="gameSection" style="display:none;">
+        
+        <!-- Game Board -->
+        <div class="board-wrapper">
+          <div class="board" id="board"></div>
+        </div>
+
+        <!-- Reset + Scoreboard -->
+        <div class="score-section">
+          <button class="reset-btn" onclick="resetScores()">Reset Scoreboard</button>
+          <div class="scoreboard">
+            <p id="scoreX">Player X: 0</p>
+            <p id="scoreO">Player O: 0</p>
+            <p id="scoreDraw">Draws: 0</p>
+          </div>
+        </div>
+
+        <!-- Bottom Banner Ad -->
+        <div class="bottom-ad">
+          <ins class="adsbygoogle"
+              style="display:block; width:728px; height:90px; margin: 15px auto;"
+              data-ad-client="ca-pub-xxxxxxxxxxxxxxxx"
+              data-ad-slot="3333333333"></ins>
+          <script>
+            (adsbygoogle = window.adsbygoogle || []).push({});
+          </script>
+        </div>
+      </div>
+    </main>
+
+    <!-- Right Sidebar Ads -->
+    <aside class="sidebar right-sidebar">
+      <ins class="adsbygoogle"
+          style="display:block; width:160px; height:600px"
+          data-ad-client="ca-pub-xxxxxxxxxxxxxxxx"
+          data-ad-slot="2222222222"></ins>
+      <script>
+        (adsbygoogle = window.adsbygoogle || []).push({});
+      </script>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
